@@ -1,0 +1,61 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1094001,
+    "appName": "Menu Apps",
+    "appType": "app",
+    "version": {
+      "code": 2,
+      "name": "1.1.0"
+    },
+    "icon": "icon.png",
+    "vender": "gtr4-custom",
+    "description": "Menu personalizado de apps instalados e nativos para Amazfit GTR 4"
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "3.6.0",
+      "minVersion": "3.0.0"
+    }
+  },
+  "targets": {
+    "gtr-4": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "gtr-4",
+          "deviceSource": 7930112
+        },
+        {
+          "name": "gtr-4-w",
+          "deviceSource": 7930113
+        },
+        {
+          "name": "gtr-4-cn",
+          "deviceSource": 7864577
+        }
+      ],
+      "designWidth": 466
+    }
+  },
+  "i18n": {
+    "pt-BR": {
+      "appName": "Menu Apps"
+    },
+    "pt": {
+      "appName": "Menu Apps"
+    },
+    "en-US": {
+      "appName": "App Menu"
+    }
+  },
+  "defaultLanguage": "pt-BR"
+}
